@@ -8,7 +8,7 @@
 <br/>
 Every app here was generated online with [prompt2app.dev](https://prompt2app.dev) — free, open source and ready to use.
 
-[百密 100pass](https://github.com/prompt2app/100pass) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
+[百密 100pass](https://github.com/prompt2app/100pass) · [PP远程 PPDesk](https://github.com/prompt2app/ppdesk) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
 </div>
 
@@ -18,7 +18,8 @@ Every app here was generated online with [prompt2app.dev](https://prompt2app.dev
 
 | 软件 App | 说明 Description |
 |---|---|
-| [百密 100pass](https://github.com/prompt2app/100pass) | **1Password 免费开源的替代品**。本地加密的密码管理器，一个主密码管住所有账号：一键填充、登录后自动保存、密码生成、两步验证码、弱密码检查 · Free & open-source 1Password alternative |
+| [百密 100pass](https://github.com/prompt2app/100pass) | **1Password 免费开源的替代品**。本地加密的密码管理器，一个主密码管住所有账号：一键填充、登录后自动保存、密码生成、两步验| [PP远程 PPDesk](https://github.com/prompt2app/ppdesk) | **开源远程桌面 / 远程协助**。输入设备 ID + 验证码就能远程控制电脑：WebRTC 点对点直连、低延迟，验证码不经服务器，可自建服务器；支持切换显示器、调画质和分辨率、剪贴板同步、发送文件。[下载 Download](https://github.com/prompt2app/ppdesk/releases/latest) · [介绍页](https://prompt2app.dev/apps/ppdesk/) · Open-source remote desktop, P2P & self-hostable |
+证码、弱密码检查 · Free & open-source 1Password alternative |
 
 ### 🍎 Mac
 
