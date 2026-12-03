@@ -2,101 +2,56 @@
 
 # Prompt2App
 
-**One sentence. One business system.**
+**分享 AI 生成的免费 App · Free apps built with AI**
 
-An open-source AI platform for generating business applications: describe what you need in plain language and get a ready-to-run ERP, CRM, OA, inventory, approval-workflow system and more.
-Don't want to write code? Use it with zero code. Need deep customization? Take over with low code at any time.
+这里的每个软件都是通过 [prompt2app.dev](https://prompt2app.dev) 在线生成的：一句话描述需求，AI 写出完整工程。免费、开源、下载就能用。
+<br/>
+Every app here was generated online with [prompt2app.dev](https://prompt2app.dev) — free, open source and ready to use.
 
-[Website](https://prompt2app.cn) · [中文](./README.zh-CN.md) · [Docs](https://prompt2app.cn/docs) · [Live Demo](https://prompt2app.app)
-
-![License](https://img.shields.io/badge/license-Apache--2.0-blue)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
-![Status](https://img.shields.io/badge/status-early%20development-orange)
-
-<!-- Replace with a 30-second demo GIF: type one sentence → a working CRM appears -->
-<img src="docs/assets/demo.gif" alt="Prompt2App demo" width="800" />
+[百密 100pass](https://github.com/prompt2app/100pass) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
 </div>
 
 ---
 
-## ✨ What is Prompt2App?
+### 💻 Mac + Windows
 
-Building internal business systems is still slow and expensive. Traditional low-code platforms speed things up, but you still spend days dragging, dropping and configuring.
-
-Prompt2App removes that step entirely. Just say:
-
-> "Build me an inventory management system with purchase orders and low-stock alerts. Orders over 50,000 need two levels of approval."
-
-Prompt2App generates the complete system: data models, pages, forms, permissions, workflows and reports. What you get is a real, running application — use it right away, or keep refining it through conversation.
-
-## 🚀 Key Features
-
-- **One sentence to an app**: describe your requirements and get a complete, runnable business system.
-- **Zero code**: business users create and modify apps just by chatting.
-- **Low code**: developers can open the visual editor or the generated source code and customize freely.
-- **Business capabilities out of the box**: data modeling, CRUD, role-based permissions, approval workflows, dashboards and reports.
-- **Conversational iteration**: "Add a customer tier field", "Send an email automatically when a deal closes" — the system updates instantly.
-- **Model-agnostic**: supports Claude, GPT, DeepSeek, Qwen and local models through a pluggable LLM layer.
-- **Self-hosted and fully open source**: your data stays on your own servers, your code can be exported anytime — no platform lock-in.
-
-## 🧩 What can it build?
-
-| Category | Examples |
+| 软件 App | 说明 Description |
 |---|---|
-| ERP | Purchasing, sales, inventory, finance |
-| CRM | Leads, customers, sales pipeline, follow-ups |
-| OA | Approvals, leave requests, expense claims, announcements |
-| Operations | Asset management, work orders, shift scheduling |
-| More | If you can describe it clearly, Prompt2App can build the first version for you |
+| [百密 100pass](https://github.com/prompt2app/100pass) | **1Password 免费开源的替代品**。本地加密的密码管理器，一个主密码管住所有账号：一键填充、登录后自动保存、密码生成、两步验证码、弱密码检查 · Free & open-source 1Password alternative |
 
-## ⚡ Quick Start
+### 🍎 Mac
 
-```bash
-# Clone the repository
-git clone https://github.com/prompt2app/prompt2app.git
-cd prompt2app
+| 软件 App | 说明 Description |
+|---|---|
+| [QuickSwitch](https://github.com/prompt2app/QuickSwitch) | 菜单栏开关工具，点一下切换常用系统设置（One Switch 开源替代）· Menu bar toggles for macOS |
+| [weblink-launcher](https://github.com/prompt2app/weblink-launcher) | 用 Spotlight 快速打开常用网址：按 ⌘空格 输入名称回车即可打开 · Open your favorite URLs from Spotlight |
 
-# Configure your LLM
-cp .env.example .env
+### 🪟 Windows
 
-# Start
-docker compose up -d
-```
+即将推出 · Coming soon
 
-Open `http://localhost:3000` and type your first sentence.
+### 🧩 浏览器插件 · Browser extensions
 
-> ⚠️ The project is in early development. Commands and APIs may change.
+| 插件 Extension | 说明 Description |
+|---|---|
+| [百密 100pass 插件](https://github.com/prompt2app/100pass) | Chrome / Edge 插件，在网页上自动填充和保存密码，配合百密桌面 App 使用 · Autofill for Chrome / Edge |
+| [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) | **BlockSite 免费开源替代，完全本地运行**。Chrome 网站拦截插件：拦截规则和时间表、每日限额、专注计时、统计、密码保护；不要账号、不联网 · 100% offline website blocker for Chrome |
 
-## 🏗️ How It Works
+### 🛠️ 开发辅助 · Developer tools
 
-```
-Prompt → Requirement analysis → Data model → Pages & workflows → Running app
-            (LLM Agent)         (model gen)   (page/flow gen)    (deploy/export)
-                 ↑                                                    │
-                 └──────────── Continuous refinement via chat ────────┘
-```
+| 项目 Project | 说明 Description |
+|---|---|
+| [claude-fangfeng](https://github.com/prompt2app/claude-fangfeng) | Claude 防封指南：风控原理、环境检测、指纹浏览器、Claude Code 教程，在线阅读 [claucc.net](https://claucc.net) · Claude anti-ban guide |
 
-## 🗺️ Roadmap
+### ✨ 一句话生成 App · Build an app from one sentence
 
-- [ ] Generate data models and CRUD pages from one sentence
-- [ ] Role-based permission system
-- [ ] Visual workflow / approval engine
-- [ ] Dashboards and reports
-- [ ] Visual low-code editor
-- [ ] Source code export
-- [ ] App template marketplace
-- [ ] Plugins and API integrations
+用一句话描述你想要的软件，AI 帮你写出完整工程，并在云端自动打包出 **Windows / macOS / Android** 安装包，下载就能用。
+<br/>
+Describe the app you want in one sentence — AI writes the full project and builds installers for Windows, macOS and Android in the cloud.
 
-## 🤝 Contributing
+👉 **立即体验 Try it：[prompt2app.dev/create](https://prompt2app.dev/create)**
 
-All kinds of contributions are welcome: code, docs, app templates, bug reports and feature requests.
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for details.
-
-## ⭐ Support the Project
-
-If you find Prompt2App useful, please give it a Star so more people can discover it.
-
-## 📄 License
-
-[Apache License 2.0](./LICENSE)
+> 🔒 目前为**邀请码内测**，需要邀请码才能使用，可加 QQ 群 **1061861709** 申请。
+> <br/>
+> Currently in invite-only beta — an invite code is required.
