@@ -25,7 +25,7 @@ Every app here was generated online with [prompt2app.dev](https://prompt2app.dev
 
 | 软件 App | 说明 Description |
 |---|---|
-| [百邮 100mail](https://github.com/prompt2app/100mail) | **开源 Mac 邮箱客户端**。多账号统一收件箱（QQ / 163 / 126 / Gmail / iCloud / Outlook 等 IMAP）：新邮件秒到、Dock 未读角标和系统通知、✓ 一键处理完、置顶、黑名单和收件规则、全文搜索、深浅色主题；数据只存本机，自带命令行给 AI 用。[下载 Download](https://github.com/prompt2app/100mail/releases/latest) · Open-source email client for macOS, local-first |
+| [百邮 100mail](https://github.com/prompt2app/100mail) | **开源 Mac 邮箱客户端**。多账号统一收件箱（QQ / 163 / 126 / Gmail / iCloud / Outlook 等 IMAP）：新邮件秒到、Dock 未读角标和系统通知、✓ 一键处理完、置顶、黑名单和收件规则、全文搜索、深浅色主题；数据只存本机，自带命令行给 AI 用。[下载 Download](https://prompt2app.dev/apps/100mail/) · [介绍页](https://prompt2app.dev/apps/100mail/) · Open-source email client for macOS, local-first |
 | [QuickSwitch](https://github.com/prompt2app/QuickSwitch) | 菜单栏开关工具，点一下切换常用系统设置（One Switch 开源替代）· Menu bar toggles for macOS |
 | [weblink-launcher](https://github.com/prompt2app/weblink-launcher) | 用 Spotlight 快速打开常用网址：按 ⌘空格 输入名称回车即可打开 · Open your favorite URLs from Spotlight |
 
