@@ -20,7 +20,7 @@ Every app here was generated online with [prompt2app.dev](https://prompt2app.dev
 |---|---|
 | [百密 100pass](https://github.com/prompt2app/100pass) | **1Password 免费开源的替代品**。本地加密的密码管理器，一个主密码管住所有账号：一键填充、登录后自动保存、密码生成、两步验证码、弱密码检查 · Free & open-source 1Password alternative |
 | [PP远程 PPDesk](https://github.com/prompt2app/ppdesk) | **开源远程桌面 / 远程协助**。输入设备 ID + 验证码就能远程控制电脑：WebRTC 点对点直连、低延迟，验证码不经服务器，可自建服务器；支持切换显示器、调画质和分辨率、剪贴板同步、发送文件。[下载 Download](https://github.com/prompt2app/ppdesk/releases/latest) · [介绍页](https://prompt2app.dev/apps/ppdesk/) · Open-source remote desktop, P2P & self-hostable |
-| [百邮 100mail](https://github.com/prompt2app/100mail) | **开源 Mac / Windows 邮箱客户端**。多账号统一收件箱（QQ / 163 / 126 / Gmail / iCloud / Outlook 等 IMAP）：新邮件秒到、程序坞 / 任务栏未读数和系统通知、✓ 一键处理完、置顶、黑名单和收件规则、全文搜索、深浅色主题；数据只存本机，自带命令行给 AI 用。[下载 Download](https://prompt2app.dev/apps/100mail/) · [介绍页](https://prompt2app.dev/apps/100mail/) · Open-source email client for macOS & Windows, local-first |
+| [百邮 100mail](https://github.com/prompt2app/100mail) | **开源 Mac / Windows 邮箱客户端，邮箱太多也不乱**。QQ / 163 / 126 / 腾讯企业邮 / Gmail / iCloud / Outlook 等多个邮箱一个统一收件箱；自带 `100mail` 命令行，Claude Code、Codex 等 AI 助手能帮你查邮件、总结未读、起草回复（默认关闭、按账号授权）；界面干净，浅深色一键切换，E 归档 / R 回复 / Ctrl+K 指令中心；✓ 一键处理完、黑名单和收件规则、中文全文搜索；数据只存本机。[下载 Download](https://github.com/prompt2app/100mail/releases/latest) · [介绍页](https://prompt2app.dev/apps/100mail/) · Open-source email client for macOS & Windows: one inbox for all accounts, with a CLI for AI agents |
 
 ### 🍎 Mac
 
