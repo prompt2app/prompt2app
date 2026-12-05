@@ -8,7 +8,7 @@
 <br/>
 Every app here was generated online with [prompt2app.dev](https://prompt2app.dev) — free, open source and ready to use.
 
-[百密 100pass](https://github.com/prompt2app/100pass) · [PP远程 PPDesk](https://github.com/prompt2app/ppdesk) · [百邮 100mail](https://github.com/prompt2app/100mail) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
+[百密 100pass](https://github.com/prompt2app/100pass) · [PP远程 PPDesk](https://github.com/prompt2app/ppdesk) · [百邮 100mail](https://github.com/prompt2app/100mail) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [百夜 100night](https://github.com/prompt2app/100night) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
 </div>
 
@@ -39,6 +39,7 @@ Every app here was generated online with [prompt2app.dev](https://prompt2app.dev
 |---|---|
 | [百密 100pass 插件](https://github.com/prompt2app/100pass) | Chrome / Edge 插件，在网页上自动填充和保存密码，配合百密桌面 App 使用 · Autofill for Chrome / Edge |
 | [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) | **BlockSite 免费开源替代，完全本地运行**。Chrome 网站拦截插件：拦截规则和时间表、每日限额、专注计时、统计、密码保护；不要账号、不联网 · 100% offline website blocker for Chrome |
+| [百夜 100night](https://github.com/prompt2app/100night) | **Dark Reader 平替，深色更好看、设置更顺手**。Chrome / Edge 网页深色模式插件：炭灰 / 柔和 / 纯黑 / 暖灰四套配色并保留品牌色，深灰图标自动提亮，识别网站自带深色；跟随系统或按时间切换，已打开网页即时生效不用刷新。[下载 Download](https://github.com/prompt2app/100night/releases/latest) · [介绍页](https://prompt2app.dev/apps/100night/) · Good-looking dark mode for Chrome / Edge |
 
 ### 🛠️ 开发辅助 · Developer tools
 
