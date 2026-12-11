@@ -8,7 +8,7 @@
 <br/>
 Every app here was generated online with [prompt2app.dev](https://prompt2app.dev) — free, open source and ready to use.
 
-[百密 100pass](https://github.com/prompt2app/100pass) · [PP远程 PPDesk](https://github.com/prompt2app/ppdesk) · [百邮 100mail](https://github.com/prompt2app/100mail) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [百夜 100night](https://github.com/prompt2app/100night) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
+[100Pass 百密](https://github.com/prompt2app/100pass) · [PPDesk PP远程](https://github.com/prompt2app/ppdesk) · [100mail 百邮](https://github.com/prompt2app/100mail) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [100night 百夜](https://github.com/prompt2app/100night) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
 </div>
 
@@ -18,9 +18,9 @@ Every app here was generated online with [prompt2app.dev](https://prompt2app.dev
 
 | 软件 App | 说明 Description |
 |---|---|
-| [百密 100pass](https://github.com/prompt2app/100pass) | **1Password 免费开源的替代品**。本地加密的密码管理器，一个主密码管住所有账号：一键填充、登录后自动保存、密码生成、两步验证码、弱密码检查 · Free & open-source 1Password alternative |
-| [PP远程 PPDesk](https://github.com/prompt2app/ppdesk) | **开源远程桌面 / 远程协助**。输入设备 ID + 验证码就能远程控制电脑：WebRTC 点对点直连、低延迟，验证码不经服务器，可自建服务器；支持切换显示器、调画质和分辨率、剪贴板同步、发送文件。[下载 Download](https://github.com/prompt2app/ppdesk/releases/latest) · [介绍页](https://prompt2app.dev/apps/ppdesk/) · Open-source remote desktop, P2P & self-hostable |
-| [百邮 100mail](https://github.com/prompt2app/100mail) | **开源 Mac / Windows 邮箱客户端，邮箱太多也不乱**。QQ / 163 / 126 / 腾讯企业邮 / Gmail / iCloud / Outlook 等多个邮箱一个统一收件箱；自带 `100mail` 命令行，Claude Code、Codex 等 AI 助手能帮你查邮件、总结未读、起草回复（默认关闭、按账号授权）；界面干净，浅深色一键切换，E 归档 / R 回复 / Ctrl+K 指令中心；✓ 一键处理完、黑名单和收件规则、中文全文搜索；数据只存本机。[下载 Download](https://github.com/prompt2app/100mail/releases/latest) · [介绍页](https://prompt2app.dev/apps/100mail/) · Open-source email client for macOS & Windows: one inbox for all accounts, with a CLI for AI agents |
+| [100Pass 百密](https://github.com/prompt2app/100pass) | **1Password 免费开源的替代品**。本地加密的密码管理器，一个主密码管住所有账号：一键填充、登录后自动保存、密码生成、两步验证码、弱密码检查 · Free & open-source 1Password alternative |
+| [PPDesk PP远程](https://github.com/prompt2app/ppdesk) | **开源远程桌面 / 远程协助**。输入设备 ID + 验证码就能远程控制电脑：WebRTC 点对点直连、低延迟，验证码不经服务器，可自建服务器；支持切换显示器、调画质和分辨率、剪贴板同步、发送文件。[下载 Download](https://github.com/prompt2app/ppdesk/releases/latest) · [介绍页](https://prompt2app.dev/apps/ppdesk/) · Open-source remote desktop, P2P & self-hostable |
+| [100mail 百邮](https://github.com/prompt2app/100mail) | **开源 Mac / Windows 邮箱客户端，邮箱太多也不乱**。QQ / 163 / 126 / 腾讯企业邮 / Gmail / iCloud / Outlook 等多个邮箱一个统一收件箱；自带 `100mail` 命令行，Claude Code、Codex 等 AI 助手能帮你查邮件、总结未读、起草回复（默认关闭、按账号授权）；界面干净，浅深色一键切换，E 归档 / R 回复 / Ctrl+K 指令中心；✓ 一键处理完、黑名单和收件规则、中文全文搜索；数据只存本机。[下载 Download](https://github.com/prompt2app/100mail/releases/latest) · [介绍页](https://prompt2app.dev/apps/100mail/) · Open-source email client for macOS & Windows: one inbox for all accounts, with a CLI for AI agents |
 
 ### 🍎 Mac
 
@@ -37,9 +37,9 @@ Every app here was generated online with [prompt2app.dev](https://prompt2app.dev
 
 | 插件 Extension | 说明 Description |
 |---|---|
-| [百密 100pass 插件](https://github.com/prompt2app/100pass) | Chrome / Edge 插件，在网页上自动填充和保存密码，配合百密桌面 App 使用 · Autofill for Chrome / Edge |
+| [100Pass 百密 插件](https://github.com/prompt2app/100pass) | Chrome / Edge 插件，在网页上自动填充和保存密码，配合百密桌面 App 使用 · Autofill for Chrome / Edge |
 | [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) | **BlockSite 免费开源替代，完全本地运行**。Chrome 网站拦截插件：拦截规则和时间表、每日限额、专注计时、统计、密码保护；不要账号、不联网 · 100% offline website blocker for Chrome |
-| [百夜 100night](https://github.com/prompt2app/100night) | **Dark Reader 平替，深色更好看、设置更顺手**。Chrome / Edge 网页深色模式插件：炭灰 / 柔和 / 纯黑 / 暖灰四套配色并保留品牌色，深灰图标自动提亮，识别网站自带深色；跟随系统或按时间切换，已打开网页即时生效不用刷新。[下载 Download](https://github.com/prompt2app/100night/releases/latest) · [介绍页](https://prompt2app.dev/apps/100night/) · Good-looking dark mode for Chrome / Edge |
+| [100night 百夜](https://github.com/prompt2app/100night) | **Dark Reader 平替，深色更好看、设置更顺手**。Chrome / Edge 网页深色模式插件：炭灰 / 柔和 / 纯黑 / 暖灰四套配色并保留品牌色，深灰图标自动提亮，识别网站自带深色；跟随系统或按时间切换，已打开网页即时生效不用刷新。[下载 Download](https://github.com/prompt2app/100night/releases/latest) · [介绍页](https://prompt2app.dev/apps/100night/) · Good-looking dark mode for Chrome / Edge |
 
 ### 🛠️ 开发辅助 · Developer tools
 
