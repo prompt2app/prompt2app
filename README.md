@@ -8,7 +8,7 @@
 <br/>
 Every app here was generated online with [prompt2app.dev](https://prompt2app.dev) — free, open source and ready to use.
 
-[100Pass 百密](https://github.com/prompt2app/100pass) · [PPDesk PP远程](https://github.com/prompt2app/ppdesk) · [100mail 百邮](https://github.com/prompt2app/100mail) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [100night 百夜](https://github.com/prompt2app/100night) · [100shot 百截](https://github.com/prompt2app/100shot) · [100bot 百工](https://github.com/prompt2app/100bot) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
+[100Pass 百密](https://github.com/prompt2app/100pass) · [PPDesk PP远程](https://github.com/prompt2app/ppdesk) · [100mail 百邮](https://github.com/prompt2app/100mail) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [100night 百夜](https://github.com/prompt2app/100night) · [100shot 百截](https://github.com/prompt2app/100shot) · [100tab 百切](https://github.com/prompt2app/100tab) · [100bot 百工](https://github.com/prompt2app/100bot) · [QuickSwitch 开关栏](https://github.com/prompt2app/QuickSwitch) · [WebLink 网页快开](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
 </div>
 
@@ -28,8 +28,9 @@ Every app here was generated online with [prompt2app.dev](https://prompt2app.dev
 | 软件 App | 说明 Description |
 |---|---|
 | [100shot 百截](https://github.com/prompt2app/100shot) | **完全免费的 Mac 截图工具，iShot 收费功能这里都免费**。抖音 / 小红书风格文字一键套用、带壳截图、像 Excalidraw 一样的手绘画板、AI 一句话改图（支持 Gemini / 通义 / 豆包 / OpenAI 兼容）、长截图、录屏（可导出 GIF）、多窗口截图、识别文字和截图翻译。[下载 Download](https://github.com/prompt2app/100shot/releases/latest) · [介绍页](https://prompt2app.dev/apps/100shot/) · Free Mac screenshot tool: styled text, device frames, sketch board, AI editing, scrolling capture, screen recording |
-| [QuickSwitch](https://github.com/prompt2app/QuickSwitch) | 菜单栏开关工具，点一下切换常用系统设置（One Switch 开源替代）· Menu bar toggles for macOS |
-| [weblink-launcher](https://github.com/prompt2app/weblink-launcher) | 用 Spotlight 快速打开常用网址：按 ⌘空格 输入名称回车即可打开 · Open your favorite URLs from Spotlight |
+| [100tab 百切](https://github.com/prompt2app/100tab) | **轻量的 Mac 窗口切换工具，DockDoor 太重就用它**。Option / Ctrl + Tab 按窗口切换、每个窗口带缩略图，鼠标停在 Dock 图标上预览窗口；设置只有 18 项，安装包不到 1 MB。[源码](https://github.com/prompt2app/100tab) · Lightweight window switcher with thumbnails and Dock previews |
+| [QuickSwitch 开关栏](https://github.com/prompt2app/QuickSwitch) | 菜单栏开关工具，点一下切换常用系统设置（One Switch 开源替代）。[下载 Download](https://github.com/prompt2app/QuickSwitch/releases/latest) · [介绍页](https://prompt2app.dev/apps/quickswitch/) · Menu bar toggles for macOS |
+| [WebLink 网页快开](https://github.com/prompt2app/weblink-launcher) | 用 Spotlight 快速打开常用网址：按 ⌘空格 输入名称回车即可打开。[下载 Download](https://github.com/prompt2app/weblink-launcher/releases/latest) · [介绍页](https://prompt2app.dev/apps/weblink-launcher/) · Open your favorite URLs from Spotlight |
 
 ### 🪟 Windows
 
