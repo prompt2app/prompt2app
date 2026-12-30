@@ -6,7 +6,7 @@
 
 ### [官网 prompt2app.cn](https://prompt2app.cn/) ｜ [Official site](https://prompt2app.dev/en/) ｜ [日本語](https://prompt2app.dev/ja/)
 
-<a href="https://prompt2app.cn/"><img src="https://prompt2app.cn/assets/og.png" alt="Prompt2App 官网：一句话生成软件、网站和业务系统" width="640"></a>
+<a href="https://prompt2app.cn/"><img src="https://prompt2app.dev/assets/og.png?v=2" alt="Prompt2App 官网：一句话生成软件、网站和业务系统" width="640"></a>
 
 </div>
 
