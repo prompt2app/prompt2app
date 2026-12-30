@@ -2,17 +2,42 @@
 
 # Prompt2App
 
-**分享 AI 生成的免费 App · Free apps built with AI**
+**一句话生成软件、网站和业务系统 · Turn one sentence into software, websites and business systems**
 
-这里的每个软件都是通过 [prompt2app.dev](https://prompt2app.dev) 在线生成的：一句话描述需求，AI 写出完整工程。免费、开源、下载就能用。
-<br/>
-Every app here was generated online with [prompt2app.dev](https://prompt2app.dev) — free, open source and ready to use.
+### [官网 prompt2app.cn](https://prompt2app.cn/) ｜ [Official site](https://prompt2app.dev/en/) ｜ [日本語](https://prompt2app.dev/ja/)
 
-[100Pass 百密](https://github.com/prompt2app/100pass) · [PPDesk PP远程](https://github.com/prompt2app/ppdesk) · [100mail 百邮](https://github.com/prompt2app/100mail) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [100night 百夜](https://github.com/prompt2app/100night) · [100shot 百截](https://github.com/prompt2app/100shot) · [100tab 百切](https://github.com/prompt2app/100tab) · [100Recorder 百录](https://github.com/prompt2app/100Recorder) · [100bot 百工](https://github.com/prompt2app/100bot) · [QuickSwitch 开关栏](https://github.com/prompt2app/QuickSwitch) · [WebLink 网页快开](https://github.com/prompt2app/weblink-launcher) · [100note 百记](https://github.com/prompt2app/100note) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
+<a href="https://prompt2app.cn/"><img src="https://prompt2app.cn/assets/og.png" alt="Prompt2App 官网：一句话生成软件、网站和业务系统" width="640"></a>
 
 </div>
 
+## Prompt2App 是什么 · What is Prompt2App
+
+Prompt2App 是一个 AI 应用生成平台。用一句话描述需求，AI 写出完整程序，在云端打包好，下载就能用，并附上全部源码。
+<br/>
+Prompt2App is an AI app builder. Describe what you need in one sentence, and AI writes the complete program, builds it in the cloud and gives you the installers with all the source code.
+
+| 能做什么 What it makes | 你会拿到 What you get |
+|---|---|
+| [电脑软件和手机 App](https://prompt2app.cn/create/?kind=app) · Desktop and mobile apps | Windows `.exe`、Mac `.dmg`、安卓 `.apk` 安装包，也能做微信小程序 · Installers, or a WeChat mini-program |
+| [网站](https://prompt2app.cn/create/?kind=web) · Websites | 电脑和手机都能打开，在线预览 · Works on desktop and phone, with online preview |
+| [业务系统](https://prompt2app.cn/create/?kind=business) · Business systems | 前端 + 后端接口 + MySQL 数据库，附 Docker 部署文件 · Frontend, backend, MySQL and Docker files |
+| [PPT](https://prompt2app.cn/create/?kind=ppt) 和 [Word 文档](https://prompt2app.cn/create/?kind=doc) · Slides and documents | 可继续编辑的 `.pptx` 和 `.docx` · Editable files |
+
+[看真实案例](https://prompt2app.cn/cases/) · [视频教程](https://prompt2app.cn/tutorials/) · [立即生成](https://prompt2app.cn/create/) · [Create an app](https://prompt2app.dev/en/create/)
+
+新用户注册送免费体验次数，不需要邀请码。交流 QQ 群：**1061861709**
+<br/>
+New users get free trial runs. No invite code needed.
+
 ---
+
+## 免费开源软件 · Free and open-source apps
+
+下面的软件都是用 Prompt2App 做的，免费、开源、下载就能用。
+<br/>
+Every app below was made with Prompt2App: free, open source and ready to use.
+
+[100Pass 百密](https://github.com/prompt2app/100pass) · [PPDesk PP远程](https://github.com/prompt2app/ppdesk) · [100mail 百邮](https://github.com/prompt2app/100mail) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [100night 百夜](https://github.com/prompt2app/100night) · [100shot 百截](https://github.com/prompt2app/100shot) · [100tab 百切](https://github.com/prompt2app/100tab) · [100Recorder 百录](https://github.com/prompt2app/100Recorder) · [100bot 百工](https://github.com/prompt2app/100bot) · [QuickSwitch 开关栏](https://github.com/prompt2app/QuickSwitch) · [WebLink 网页快开](https://github.com/prompt2app/weblink-launcher) · [100note 百记](https://github.com/prompt2app/100note) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
 ### 💻 Mac + Windows
 
@@ -51,15 +76,3 @@ Every app here was generated online with [prompt2app.dev](https://prompt2app.dev
 | 项目 Project | 说明 Description |
 |---|---|
 | [claude-fangfeng](https://github.com/prompt2app/claude-fangfeng) | Claude 防封指南：风控原理、环境检测、指纹浏览器、Claude Code 教程，在线阅读 [claucc.net](https://claucc.net) · Claude anti-ban guide |
-
-### ✨ 一句话生成 App · Build an app from one sentence
-
-用一句话描述你想要的软件，AI 帮你写出完整工程，并在云端自动打包出 **Windows / macOS / Android** 安装包，下载就能用。
-<br/>
-Describe the app you want in one sentence — AI writes the full project and builds installers for Windows, macOS and Android in the cloud.
-
-👉 **立即体验 Try it：[prompt2app.dev/create](https://prompt2app.dev/create)**
-
-> 🔒 目前为**邀请码内测**，需要邀请码才能使用，可加 QQ 群 **1061861709** 申请。
-> <br/>
-> Currently in invite-only beta — an invite code is required.
